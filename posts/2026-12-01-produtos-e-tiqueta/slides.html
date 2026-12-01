@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#ccc}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;color:#12317f;padding:110px 96px;display:flex;flex-direction:column}
+.blue{background:#12317f;color:#fff}
+.orange{color:#F97316}
+.tagline{font-weight:600;font-size:30px;letter-spacing:4px;text-transform:uppercase;color:#F97316}
+h1{font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-2px}
+h2{font-weight:800;font-size:80px;line-height:1.05;letter-spacing:-1px}
+p{font-size:40px;line-height:1.35;font-weight:500}
+.foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:28px}
+.foot img{height:56px}
+.dots{display:flex;gap:10px}.dots i{width:14px;height:14px;border-radius:50%;background:currentColor;opacity:.25}.dots i.on{opacity:1;background:#F97316}
+.chip{display:inline-block;background:#F97316;color:#fff;font-weight:700;font-size:34px;padding:12px 30px;border-radius:999px}
+.list{margin-top:70px;display:flex;flex-direction:column;gap:44px}
+.item{display:flex;gap:28px;align-items:center;font-size:44px;font-weight:600;line-height:1.2}
+.item span{flex:0 0 92px;height:92px;border-radius:24px;background:#FFF1E7;color:#F97316;font-weight:800;font-size:40px;display:flex;align-items:center;justify-content:center}
+.blue .item span{background:rgba(255,255,255,.12)}
+.tbl{margin-top:56px;border-radius:28px;overflow:hidden;border:4px solid #12317f}
+.tbl .r{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.15fr);font-size:36px;font-weight:600;border-top:3px solid #e3e8f4}
+.tbl .r:first-child{border-top:none;background:#12317f;color:#fff;font-weight:800}
+.tbl .r div{padding:24px 26px;line-height:1.2}
+.tbl .r div+div{border-left:3px solid #e3e8f4}
+.tbl .r:first-child div+div{border-left-color:rgba(255,255,255,.2)}
+.tbl .r div.hl{color:#F97316;font-weight:800}
+.qa{margin-top:60px;display:flex;flex-direction:column;gap:28px}
+.ans{border-radius:28px;padding:30px 36px;font-size:38px;font-weight:600;line-height:1.3;border:4px solid rgba(255,255,255,.35)}
+.ans b{font-weight:800}
+.ans.yes{background:#F97316;border-color:#F97316}
+.vs{display:flex;gap:30px;margin-top:80px}
+.vs div{flex:1;border-radius:32px;padding:44px 20px;text-align:center;font-weight:800;font-size:52px;line-height:1.1}
+.vs small{display:block;font-size:28px;font-weight:600;margin-top:14px;opacity:.85}
+.kits{margin-top:60px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.kits div{border-radius:26px;background:rgba(255,255,255,.1);text-align:center;padding:30px 0 26px;font-weight:800;font-size:64px;line-height:1}
+.kits div.hl{background:#F97316}
+.kits small{display:block;font-size:22px;font-weight:600;margin-top:12px;opacity:.85}
+.mk{display:flex;flex-wrap:wrap;gap:20px;margin-top:60px}
+.mk span{border:4px solid rgba(255,255,255,.5);border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px}
+</style></head><body>
+</head><body>
+
+<!-- 1 CAPA -->
+<div class="s blue" id="s1">
+  <div class="tagline">Vitrine da fábrica</div>
+  <h1 style="margin-top:40px">O que a<br>E-tiqueta<br><span class="orange">vende?</span></h1>
+  <p style="margin-top:50px;opacity:.85">Etiquetas feitas para quem vende online. Arraste e conheça. 👉</p>
+  <div class="list" style="margin-top:70px">
+    <div class="item"><span>1</span>Etiqueta 10x15 couchê</div>
+    <div class="item"><span>2</span>Kits de 4 a 10 rolos</div>
+    <div class="item"><span>3</span>Etiqueta 5x2,5 cm para o Full</div>
+  </div>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 2 10x15 -->
+<div class="s" id="s2">
+  <div class="tagline">Produto 1</div>
+  <h2 style="margin-top:40px">Etiqueta<br><span class="orange">10x15</span> couchê</h2>
+  <p style="margin-top:40px;color:#333">A etiqueta de envio dos seus pedidos, impressa com ribbon.</p>
+  <div class="list">
+    <div class="item"><span>▭</span>Tamanho 10x15, papel couchê</div>
+    <div class="item"><span>↻</span>Rolo de 30 m com cerca de 200 etiquetas</div>
+    <div class="item"><span>✓</span>Para impressora com ribbon (transferência térmica)</div>
+  </div>
+  <div class="foot" style="color:#12317f"><img src="../../template/wordmark.png"><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 3 KITS -->
+<div class="s blue" id="s3">
+  <div class="tagline">Produto 2</div>
+  <h2 style="margin-top:40px">Kits de<br><span class="orange">rolos</span></h2>
+  <p style="margin-top:40px;opacity:.85">Escolha a quantidade de rolos 10x15 que combina com o seu volume de pedidos.</p>
+  <div class="kits">
+    <div>4<small>rolos</small></div><div>5<small>rolos</small></div><div>6<small>rolos</small></div><div>8<small>rolos</small></div><div class="hl">10<small>rolos</small></div>
+  </div>
+  <p style="margin-top:60px;font-size:36px;opacity:.85">Conta rápida: cada rolo tem cerca de 200 etiquetas. Um kit de 10 rolos rende cerca de 2.000 envios.</p>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 4 FULL -->
+<div class="s" id="s4">
+  <div class="tagline">Produto 3</div>
+  <h2 style="margin-top:40px">Etiqueta<br><span class="orange">5x2,5 cm</span></h2>
+  <p style="margin-top:40px;color:#333">Para identificar os produtos que você envia ao Full.</p>
+  <div class="list">
+    <div class="item"><span>▦</span>2 colunas por rolo</div>
+    <div class="item"><span>↔</span>Rolo de 10 cm de largura</div>
+    <div class="item"><span>✓</span>Papel couchê, impressão com ribbon</div>
+  </div>
+  <div class="foot" style="color:#12317f"><img src="../../template/wordmark.png"><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+</div>
+
+<!-- 5 PARA QUEM -->
+<div class="s blue" id="s5">
+  <div class="tagline">Para quem é</div>
+  <h2 style="margin-top:40px">Para quem<br><span class="orange">vende em</span></h2>
+  <div class="mk">
+    <span>Mercado Livre</span><span>Shopee</span><span>Amazon</span><span style="background:#F97316;border-color:#F97316">Full</span>
+  </div>
+  <p style="margin-top:70px;opacity:.85">Se a sua impressora usa ribbon, a etiqueta couchê da E-tiqueta é para você.</p>
+  <p style="margin-top:36px;font-size:34px;opacity:.7">Não sabe se a sua usa? Veja nosso post “Térmica ou couchê?”.</p>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+</div>
+
+<!-- 6 CTA -->
+<div class="s blue" id="s6" style="align-items:center;text-align:center;justify-content:center">
+  <img src="../../template/icon.png" style="width:340px;border-radius:50%">
+  <h2 style="margin-top:60px">Direto da<br><span class="orange">fábrica</span></h2>
+  <p style="margin-top:36px;opacity:.85">Todos os produtos estão na nossa loja do Mercado Livre.</p>
+  <div class="chip" style="margin-top:50px">👆 Link na bio</div>
+  <p style="margin-top:50px;font-weight:700;font-size:36px">Siga @e.tiqueta.oficial</p>
+  <div class="foot" style="justify-content:center"><div class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
+</div>
+</body></html>
