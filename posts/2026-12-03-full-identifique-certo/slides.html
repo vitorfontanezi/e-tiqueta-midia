@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#ccc}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;color:#12317f;padding:110px 96px;display:flex;flex-direction:column}
+.blue{background:#12317f;color:#fff}
+.orange{color:#F97316}
+.tagline{font-weight:600;font-size:30px;letter-spacing:4px;text-transform:uppercase;color:#F97316}
+h1{font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-2px}
+h2{font-weight:800;font-size:80px;line-height:1.05;letter-spacing:-1px}
+p{font-size:40px;line-height:1.35;font-weight:500}
+.foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:28px}
+.foot img{height:56px}
+.dots{display:flex;gap:10px}.dots i{width:14px;height:14px;border-radius:50%;background:currentColor;opacity:.25}.dots i.on{opacity:1;background:#F97316}
+.chip{display:inline-block;background:#F97316;color:#fff;font-weight:700;font-size:34px;padding:12px 30px;border-radius:999px}
+.list{margin-top:70px;display:flex;flex-direction:column;gap:44px}
+.item{display:flex;gap:28px;align-items:center;font-size:44px;font-weight:600;line-height:1.2}
+.item span{flex:0 0 92px;height:92px;border-radius:24px;background:#FFF1E7;color:#F97316;font-weight:800;font-size:40px;display:flex;align-items:center;justify-content:center}
+.blue .item span{background:rgba(255,255,255,.12)}
+.tbl{margin-top:56px;border-radius:28px;overflow:hidden;border:4px solid #12317f}
+.tbl .r{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.15fr);font-size:36px;font-weight:600;border-top:3px solid #e3e8f4}
+.tbl .r:first-child{border-top:none;background:#12317f;color:#fff;font-weight:800}
+.tbl .r div{padding:24px 26px;line-height:1.2}
+.tbl .r div+div{border-left:3px solid #e3e8f4}
+.tbl .r:first-child div+div{border-left-color:rgba(255,255,255,.2)}
+.tbl .r div.hl{color:#F97316;font-weight:800}
+.qa{margin-top:60px;display:flex;flex-direction:column;gap:28px}
+.ans{border-radius:28px;padding:30px 36px;font-size:38px;font-weight:600;line-height:1.3;border:4px solid rgba(255,255,255,.35)}
+.ans b{font-weight:800}
+.ans.yes{background:#F97316;border-color:#F97316}
+.vs{display:flex;gap:30px;margin-top:80px}
+.vs div{flex:1;border-radius:32px;padding:44px 20px;text-align:center;font-weight:800;font-size:52px;line-height:1.1}
+.vs small{display:block;font-size:28px;font-weight:600;margin-top:14px;opacity:.85}
+.kits{margin-top:60px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.kits div{border-radius:26px;background:rgba(255,255,255,.1);text-align:center;padding:30px 0 26px;font-weight:800;font-size:64px;line-height:1}
+.kits div.hl{background:#F97316}
+.kits small{display:block;font-size:22px;font-weight:600;margin-top:12px;opacity:.85}
+.mk{display:flex;flex-wrap:wrap;gap:20px;margin-top:60px}
+.mk span{border:4px solid rgba(255,255,255,.5);border-radius:999px;padding:16px 34px;font-weight:700;font-size:40px}
+.roll{margin-top:70px;align-self:center;width:620px;background:#fff;border-radius:28px;padding:34px 30px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.roll div{border:3px dashed #12317f;border-radius:14px;height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#12317f;font-weight:700;font-size:24px}
+.roll div b{font-family:monospace;letter-spacing:2px;font-size:30px;margin-bottom:6px}
+.note{margin-top:50px;font-size:32px;line-height:1.35;font-weight:500;opacity:.75}
+</style></head><body>
+
+<!-- 1 CAPA -->
+<div class="s blue" id="s1">
+  <div class="tagline">Dica para o Full</div>
+  <h1 style="margin-top:40px">Vai mandar<br>para o<br><span class="orange">Full?</span></h1>
+  <p style="margin-top:60px;opacity:.85">Antes de despachar, identifique cada produto do jeito certo.</p>
+  <div class="chip" style="margin-top:60px;align-self:flex-start">Arraste para o lado 👉</div>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 2 POR QUE -->
+<div class="s" id="s2">
+  <div class="tagline">Por que identificar</div>
+  <h2 style="margin-top:40px">Cada unidade<br>precisa ser<br><span class="orange">reconhecida</span></h2>
+  <p style="margin-top:50px;color:#333">No envio para o Full, o produto é conferido pelo código da etiqueta de identificação.</p>
+  <p style="margin-top:40px;color:#333">Se a etiqueta sai borrada, torta ou descola no caminho, a conferência fica difícil e o problema volta para você.</p>
+  <div class="foot" style="color:#12317f"><img src="../../template/wordmark.png"><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 3 PRODUTO -->
+<div class="s blue" id="s3">
+  <div class="tagline">A etiqueta certa</div>
+  <h2 style="margin-top:40px">Etiqueta<br><span class="orange">5x2,5 cm</span></h2>
+  <p style="margin-top:36px;opacity:.85">Feita para identificar os produtos que vão para o Full.</p>
+  <div class="roll">
+    <div><b>|||| ||| ||</b>5 x 2,5 cm</div><div><b>|| |||| |||</b>5 x 2,5 cm</div>
+    <div><b>||| || ||||</b>5 x 2,5 cm</div><div><b>|||| || |||</b>5 x 2,5 cm</div>
+  </div>
+  <div class="list" style="margin-top:60px;gap:30px">
+    <div class="item" style="font-size:38px"><span style="flex-basis:76px;height:76px;font-size:34px">▦</span>2 colunas, rolo de 10 cm de largura</div>
+    <div class="item" style="font-size:38px"><span style="flex-basis:76px;height:76px;font-size:34px">✓</span>Couchê, impressão com ribbon</div>
+  </div>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 4 CUIDADOS -->
+<div class="s" id="s4">
+  <div class="tagline">Na hora de colar</div>
+  <h2 style="margin-top:40px">4 cuidados que<br><span class="orange">evitam dor</span><br>de cabeça</h2>
+  <div class="list" style="margin-top:60px;gap:36px">
+    <div class="item" style="font-size:40px"><span>1</span>Imprima nítido, com o ribbon certo</div>
+    <div class="item" style="font-size:40px"><span>2</span>Cole em superfície lisa, limpa e seca</div>
+    <div class="item" style="font-size:40px"><span>3</span>Evite dobras e emendas de fita</div>
+    <div class="item" style="font-size:40px"><span>4</span>Confira etiqueta x produto antes de fechar a caixa</div>
+  </div>
+  <div class="foot" style="color:#12317f"><img src="../../template/wordmark.png"><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+</div>
+
+<!-- 5 COUCHE -->
+<div class="s blue" id="s5">
+  <div class="tagline">Por que couchê</div>
+  <h2 style="margin-top:40px">Código nítido,<br><span class="orange">leitura fácil</span></h2>
+  <div class="list" style="margin-top:60px">
+    <div class="item"><span>✓</span>Impressão bem definida</div>
+    <div class="item"><span>✓</span>Borra menos no manuseio</div>
+    <div class="item"><span>✓</span>Para impressora com ribbon</div>
+  </div>
+  <p class="note">Dica: confira sempre as orientações atuais do marketplace para o envio ao Full.</p>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+</div>
+
+<!-- 6 CTA -->
+<div class="s blue" id="s6" style="align-items:center;text-align:center;justify-content:center">
+  <img src="../../template/icon.png" style="width:340px;border-radius:50%">
+  <h2 style="margin-top:60px">Seu estoque<br>no Full <span class="orange">em ordem</span></h2>
+  <p style="margin-top:36px;opacity:.85">A etiqueta 5x2,5 cm está na nossa loja do Mercado Livre.</p>
+  <div class="chip" style="margin-top:50px">👆 Link na bio</div>
+  <p style="margin-top:50px;font-weight:700;font-size:36px">Siga @e.tiqueta.oficial</p>
+  <div class="foot" style="justify-content:center"><div class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
+</div>
+</body></html>
