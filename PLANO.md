@@ -31,7 +31,7 @@
 3. ✅ 2026-11-26 — "Térmica ou couchê: qual etiqueta serve na sua impressora?" — térmica direta não usa ribbon; couchê usa ribbon, imprime nítido e borra menos. (posts/2026-11-26-termica-ou-couche)
 4. ✅ 2026-12-01 — "Quais produtos a E-tiqueta vende?" — vitrine: 10x15 couchê (rolo 30 m, ~200 etiquetas), kits de 4 a 10 rolos, 5x2,5 cm 2 colunas para o Full. (Para fixar no perfil.) (posts/2026-12-01-produtos-e-tiqueta)
 4b. ✅ 2026-12-03 — "Vai mandar para o Full? Identifique certo" — etiqueta 5x2,5 em 2 colunas para identificar produtos. (posts/2026-12-03-full-identifique-certo)
-5. "5 erros que fazem sua etiqueta de envio dar problema" (impressão fraca, ribbon errado, etiqueta torta, colar em dobra/fita, guardar rolo no sol/umidade).
+5. ✅ 2026-12-08 — "5 erros que fazem sua etiqueta de envio dar problema" (impressão fraca, ribbon errado, etiqueta torta, colar em dobra/fita, guardar rolo no sol/umidade). (posts/2026-12-08-5-erros-etiqueta)
 6. "Qual kit é o seu?" — guia por volume de pedidos/dia → kit de 4, 5, 6, 8 ou 10 rolos (explicar a conta com 200 etiquetas por rolo).
 7. "Checklist de expedição do vendedor" — etiqueta, embalagem, NF, conferência, coleta.
 8. "Mitos e verdades sobre etiqueta de envio".
@@ -48,3 +48,4 @@ Quando a fila acabar, criar novos temas no mesmo estilo (educativo para vendedor
 - 2026-11-26 — "Térmica ou couchê?" (carrossel 7 slides) — publicado
 - 2026-12-01 — "Quais produtos a E-tiqueta vende?" (carrossel 6 slides) — publicado
 - 2026-12-03 — "Vai mandar para o Full? Identifique certo" (carrossel 6 slides) — publicado
+- 2026-12-08 — "5 erros que fazem sua etiqueta de envio dar problema" (carrossel 7 slides) — publicado
