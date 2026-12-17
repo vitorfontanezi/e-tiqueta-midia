@@ -51,7 +51,7 @@ Quando a fila acabar, criar novos temas no mesmo estilo (educativo para vendedor
 - 2026-12-08 — "5 erros que fazem sua etiqueta de envio dar problema" (carrossel 7 slides) — publicado
 - 2026-12-10 — "Qual kit é o seu?" (carrossel 7 slides) — publicado EM DOBRO: o Windsor retornou "Application request limit reached" nas duas tentativas, mas ambas saíram (instagram.com/p/DgyLHB3DNUB e instagram.com/p/DgyLVE-DNJU)
 - 2026-12-15 — "Checklist de expedição" (carrossel 7 slides) — publicado uma vez (instagram.com/p/Dg_DFoLDGZz), apesar de o Windsor retornar "Application request limit reached"
-- 2026-12-17 — "Mito ou verdade?" (carrossel 7 slides) — enviado para publicação
+- 2026-12-17 — "Mito ou verdade?" (carrossel 7 slides) — publicado uma vez (instagram.com/p/DhEMqGmDjq5), apesar de o Windsor retornar "Application request limit reached"
 
 ## Atenção ao publicar
 - Erro do Windsor não garante que o post não saiu. Antes de tentar de novo, conferir o feed com get_data (instagram, campos timestamp, media_permalink, media_caption) e só repetir se o post não estiver lá. O get_data usa cache: esperar cerca de 10 minutos e consultar com date_from/date_to iguais à data de hoje.
