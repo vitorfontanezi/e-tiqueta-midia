@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#ccc}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;color:#12317f;padding:110px 96px;display:flex;flex-direction:column}
+.blue{background:#12317f;color:#fff}
+.orange{color:#F97316}
+.tagline{font-weight:600;font-size:30px;letter-spacing:4px;text-transform:uppercase;color:#F97316}
+h1{font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-2px}
+h2{font-weight:800;font-size:80px;line-height:1.05;letter-spacing:-1px}
+p{font-size:40px;line-height:1.35;font-weight:500}
+.foot{position:absolute;left:96px;right:96px;bottom:70px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:28px}
+.foot img{height:56px}
+.dots{display:flex;gap:10px}.dots i{width:14px;height:14px;border-radius:50%;background:currentColor;opacity:.25}.dots i.on{opacity:1;background:#F97316}
+.chip{display:inline-block;background:#F97316;color:#fff;font-weight:700;font-size:34px;padding:12px 30px;border-radius:999px}
+.q{display:inline-block;align-self:flex-start;background:#F97316;color:#fff;font-weight:800;font-size:34px;padding:10px 28px;border-radius:999px}
+.list{margin-top:60px;display:flex;flex-direction:column;gap:36px}
+.item{display:flex;gap:28px;align-items:center;font-size:42px;font-weight:600;line-height:1.2}
+.item span{flex:0 0 120px;height:92px;border-radius:24px;background:#FFF1E7;color:#F97316;font-weight:800;font-size:38px;display:flex;align-items:center;justify-content:center}
+.blue .item span{background:rgba(255,255,255,.12)}
+.ans{margin-top:50px;border-radius:28px;padding:30px 36px;font-size:38px;font-weight:600;line-height:1.3}
+.ans.yes{background:#F97316;color:#fff}
+.ans.no{border:4px solid #12317f}
+.kits{margin-top:60px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.kits div{border-radius:26px;background:rgba(255,255,255,.1);text-align:center;padding:30px 0 26px;font-weight:800;font-size:72px;line-height:1}
+.kits div.hl{background:#F97316}
+.kits small{display:block;font-size:24px;font-weight:600;margin-top:12px;opacity:.85}
+.big{font-size:260px;font-weight:800;line-height:1;color:#F97316;position:absolute;right:70px;top:300px;opacity:.95}
+</style></head><body>
+
+<!-- 1 CAPA -->
+<div class="s blue" id="s1">
+  <div class="tagline">Perguntas frequentes</div>
+  <h1 style="margin-top:40px">Ficou com<br><span class="orange">dúvida?</span></h1>
+  <p style="margin-top:44px;opacity:.85">As 4 perguntas que mais<br>chegam sobre a nossa<br>etiqueta, respondidas.</p>
+  <div style="position:absolute;right:80px;bottom:170px;width:340px;height:340px;border-radius:50%;background:#F97316;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:240px;color:#fff">?</div>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 2 TAMANHO -->
+<div class="s" id="s2">
+  <div class="tagline">Pergunta 1</div>
+  <h2 style="margin-top:40px">Qual é o tamanho<br>da <span class="orange">etiqueta?</span></h2>
+  <p style="margin-top:40px;color:#333">A principal é a <b>10x15 cm couchê</b>, o tamanho padrão da etiqueta de envio dos marketplaces.</p>
+  <div class="list">
+    <div class="item"><span>10x15</span>Etiqueta de envio</div>
+    <div class="item"><span>5x2,5</span>Identificação de produtos para o Full (2 colunas)</div>
+  </div>
+  <div class="foot" style="color:#12317f"><img src="../../template/wordmark.png"><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 3 QUANTIDADE -->
+<div class="s blue" id="s3">
+  <div class="tagline">Pergunta 2</div>
+  <h2 style="margin-top:40px">Quantas etiquetas<br>vêm no <span class="orange">rolo?</span></h2>
+  <div class="list" style="margin-top:80px">
+    <div class="item"><span>30 m</span>Rolo de 30 metros</div>
+    <div class="item"><span>~200</span>Cerca de 200 etiquetas 10x15</div>
+  </div>
+  <p style="margin-top:80px;opacity:.85">Dica: uma etiqueta por pacote. Some seus pedidos da semana e veja quantos rolos você usa.</p>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- 4 IMPRESSORA -->
+<div class="s" id="s4">
+  <div class="tagline">Pergunta 3</div>
+  <h2 style="margin-top:40px">Serve na minha<br><span class="orange">impressora?</span></h2>
+  <p style="margin-top:40px;color:#333">Depende de um detalhe: a sua impressora usa <b>ribbon</b> (a fita de impressão)?</p>
+  <div class="ans yes"><b>Usa ribbon?</b> Serve! A couchê é feita para impressão por transferência térmica.</div>
+  <div class="ans no" style="margin-top:28px"><b>Não usa ribbon?</b> Ela é térmica direta e pede etiqueta térmica.</div>
+  <div class="foot" style="color:#12317f"><img src="../../template/wordmark.png"><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+</div>
+
+<!-- 5 KITS -->
+<div class="s blue" id="s5">
+  <div class="tagline">Pergunta 4</div>
+  <h2 style="margin-top:40px">Vende em<br><span class="orange">kit?</span></h2>
+  <p style="margin-top:36px;opacity:.85">Sim! A 10x15 couchê sai em kits para cada volume de vendas:</p>
+  <div class="kits">
+    <div>4<small>rolos</small></div>
+    <div>5<small>rolos</small></div>
+    <div>6<small>rolos</small></div>
+    <div>8<small>rolos</small></div>
+    <div class="hl">10<small>rolos</small></div>
+  </div>
+  <p style="margin-top:70px;opacity:.85">Vende muito? O kit maior evita ficar sem etiqueta no meio do expediente.</p>
+  <div class="foot"><span>@e.tiqueta.oficial</span><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+</div>
+
+<!-- 6 CTA -->
+<div class="s" id="s6" style="align-items:center;text-align:center;justify-content:center">
+  <img src="../../template/tag.png" style="width:440px">
+  <h2 style="margin-top:60px">Ainda tem<br><span class="orange">dúvida?</span></h2>
+  <p style="margin-top:36px;color:#333">Deixe nos comentários.<br>Para comprar, nossa loja fica<br>no Mercado Livre.</p>
+  <div class="chip" style="margin-top:50px">👆 Link na bio</div>
+  <p style="margin-top:50px;font-weight:700;font-size:36px">Siga @e.tiqueta.oficial</p>
+  <div class="foot" style="color:#12317f;justify-content:center"><div class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
+</div>
+</body></html>

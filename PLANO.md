@@ -36,7 +36,7 @@
 7. ✅ 2026-12-15 — "Checklist de expedição do vendedor" — etiqueta, embalagem, NF, conferência, coleta. (posts/2026-12-15-checklist-expedicao)
 8. ✅ 2026-12-17 — "Mitos e verdades sobre etiqueta de envio". (posts/2026-12-17-mitos-e-verdades)
 9. ✅ 2026-12-22 — "Por que comprar direto da fábrica?" (sem citar preços). (posts/2026-12-22-direto-da-fabrica)
-10. "Dúvidas frequentes" (tamanho, quantidade por rolo, impressora, kits).
+10. ✅ 2026-12-24 — "Dúvidas frequentes" (tamanho, quantidade por rolo, impressora, kits). (posts/2026-12-24-duvidas-frequentes)
 11. "Raio-X da etiqueta de envio" — o que é cada parte de uma etiqueta 10x15 de marketplace (código de barras, destinatário, rota/agência, QR) e por que ela precisa sair nítida (por isso a couchê com ribbon).
 12. "Sua impressora usa ribbon? Descubra em 10 segundos" — como saber se a impressora é térmica direta ou de transferência (tem o rolo de fita/ribbon?) e para qual a couchê serve.
 13. "Seu estoque de etiqueta acabou na pior hora?" — dica de planejar reposição por volume (gancho de urgência, sem preço).
@@ -53,6 +53,7 @@ Quando a fila acabar, criar novos temas no mesmo estilo (educativo para vendedor
 - 2026-12-15 — "Checklist de expedição" (carrossel 7 slides) — publicado uma vez (instagram.com/p/Dg_DFoLDGZz), apesar de o Windsor retornar "Application request limit reached"
 - 2026-12-17 — "Mito ou verdade?" (carrossel 7 slides) — publicado uma vez (instagram.com/p/DhEMqGmDjq5), apesar de o Windsor retornar "Application request limit reached"
 - 2026-12-22 — "Por que comprar direto da fábrica?" (carrossel 6 slides) — publicado
+- 2026-12-24 — "Ficou com dúvida? Perguntas frequentes" (carrossel 6 slides) — publicado
 
 ## Atenção ao publicar
 - Erro do Windsor não garante que o post não saiu. Antes de tentar de novo, conferir o feed com get_data (instagram, campos timestamp, media_permalink, media_caption) e só repetir se o post não estiver lá. O get_data usa cache: esperar cerca de 10 minutos e consultar com date_from/date_to iguais à data de hoje.
